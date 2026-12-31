@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "my-dv-pal": { "type": "http", "url": "https://mydvpal.com/mcp" }
+  }
+}

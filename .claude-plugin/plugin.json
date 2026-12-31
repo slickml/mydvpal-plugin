@@ -1,0 +1,10 @@
+{
+  "name": "my-dv-pal",
+  "displayName": "MY-DV-PAL",
+  "version": "1.0.0",
+  "description": "Diminished value and loss-of-use appraisal cases for personal injury law firms: review cases, reports, invoices and deadlines, and submit or update cases with confirmation.",
+  "author": { "name": "MY-DV-PAL LLC", "url": "https://mydvpal.com/" },
+  "homepage": "https://mydvpal.com/",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["diminished-value", "loss-of-use", "appraisal", "personal-injury", "law-firm"]
+}
